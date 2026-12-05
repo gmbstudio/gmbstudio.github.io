@@ -1,1 +1,37 @@
-{"version": 1, "salas": [], "pruebas": []}
+{
+ "version": 1,
+ "salas": [],
+ "pruebas": [],
+ "eventos": {
+  "especiales": [
+   {
+    "evento": "collect",
+    "inicio": "2026-12-22T00:00:00Z",
+    "fin": "2026-12-29T00:00:00Z",
+    "nombre": {
+     "es": "Gotas de Navidad",
+     "en": "Christmas Drops",
+     "fr": "Gouttes de Noël",
+     "de": "Weihnachtstropfen",
+     "pt": "Gotas de Natal",
+     "it": "Gocce di Natale",
+     "nl": "Kerstdruppels",
+     "pl": "Świąteczne krople",
+     "tr": "Yılbaşı Damlaları",
+     "ru": "Рождественские капли",
+     "ja": "クリスマスのしずく",
+     "ko": "크리스마스 물방울",
+     "zh-Hans": "圣诞水滴",
+     "zh-Hant": "聖誕水滴",
+     "id": "Tetes Natal",
+     "th": "หยดสีคริสต์มาส",
+     "vi": "Giọt sơn Giáng Sinh",
+     "sv": "Juldroppar",
+     "da": "Juledråber",
+     "nb": "Juledråper",
+     "fi": "Joulupisarat"
+    }
+   }
+  ]
+ }
+}
