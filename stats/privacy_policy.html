@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Privacy Policy — gmbStudio Stats</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="/">
+      <img src="../assets/icon.svg" alt="" width="36" height="36">
+      <span class="brand__text"><b>gmb</b>STUDIO</span>
+    </a>
+  </header>
+  <main>
+    <section class="section" style="max-width:760px;">
+      <h2>Privacy Policy — gmbStudio Stats</h2>
+      <p class="lead" style="font-size:16px;">Last updated: December 6, 2026</p>
+
+      <p><strong>gmbStudio Stats is an internal tool of gmbStudio</strong>, not a public app. It is used only by
+      gmbStudio to read the statistics of its own TikTok account. It has no user interface for the public and no
+      other users.</p>
+
+      <h3>What data it accesses</h3>
+      <p>Through the TikTok Login Kit and Display API, with the account owner's authorization, it reads only:
+      basic profile information (user.info.basic), profile statistics such as follower and like counts
+      (user.info.stats), and the list of the account's own public videos with their view, like, comment and
+      share counts (video.list).</p>
+
+      <h3>How it is used and stored</h3>
+      <p>The data is used only to measure the performance of gmbStudio's own videos in an internal dashboard.
+      Access tokens are stored privately on gmbStudio's own computer and are never shared. No data from other
+      TikTok users is collected. Nothing is sold, shared with third parties or used for advertising.</p>
+
+      <h3>Revoking access</h3>
+      <p>Access can be revoked at any time from TikTok (Settings and privacy → Security → Manage app permissions).
+      On request, gmbStudio deletes the stored tokens and data.</p>
+      <h3>Contact</h3>
+      <p><a href="mailto:askme@gmbstudio.cc">askme@gmbstudio.cc</a></p>
+    </section>
+  </main>
+  <footer class="footer">
+    <p>© <span id="year"></span> gmbStudio. All rights reserved.</p>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
